@@ -1,3 +1,3 @@
 # my-first-git-repo
 practice repo
-Auther - Alu Lokon
+Auther - Alu Lokon(Mr)
